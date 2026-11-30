@@ -1,0 +1,43 @@
+body{
+    background-color:yellow;
+
+}
+
+h1{
+    color:red;
+    text-align: center;
+}
+
+p{
+    font-size: 25px;
+
+}
+
+button{
+    background-color: orange;
+     padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+.nume
+{
+    color:blue;  
+}
+
+#mancare
+{
+    color:green;
+}
+
+.prezentare
+{
+    background-color:lightblue;
+    padding:20px;
+    border-radius:10px;
+    margin: 20px;
+}
+
+
+
