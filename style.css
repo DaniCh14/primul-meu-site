@@ -50,5 +50,5 @@ button{
 .butoane button  /* se va referi doar la butoanele din clasa butoane */
 {
     margin:0;
-    padding:10 px;
+    padding:10px;
 }
