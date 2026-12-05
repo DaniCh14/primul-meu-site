@@ -45,3 +45,16 @@ aside a:hover{
     border-radius: 8px;
 }
 
+.carduri{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+}
+
+.card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
