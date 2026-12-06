@@ -63,12 +63,16 @@ aside a:hover{
 padding: 20px;
 background-color: white;
 border-radius: 12px;
-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1): 
-;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
 } /*am eliminat bulinele si am scos padding-ul implicit*/
 
 .misiuni li{
     padding: 12px;
     border-bottom: 1px solid rgb(181, 177, 177);
+
+}
+.misiuni li:last-child{     /*ultimul copil al li-ului din clasa misiuni, nu are linia */
+border-bottom: none;
 }
 
