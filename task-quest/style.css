@@ -58,3 +58,7 @@ aside a:hover{
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
+.misiuni{
+    list-style:none;
+padding: 0;
+} /*am eliminat bulinele si am scos padding-ul implicit
