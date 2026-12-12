@@ -9,6 +9,5 @@ Acesta este primul meu proiect web.
 
 ## Ce am invatat
 - Structura unei pagini HTML
-- Selectori CSS
-- Clase si ID-uri
-- Margin si Padding
+- CSS,stilizari fundamentale
+- Javascript(sa fac butoanele interactive, sa pot scrie intr-un searchbar, casutele de bifat misiunile sa adune xp)
