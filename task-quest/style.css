@@ -70,9 +70,29 @@ box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 .misiuni li{
     padding: 12px;
     border-bottom: 1px solid rgb(181, 177, 177);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
 
 }
 .misiuni li:last-child{     /*ultimul copil al li-ului din clasa misiuni, nu are linia */
 border-bottom: none;
 }
 
+.gata span{
+    text-decoration:line-through; /*trage o linie prin mijlocul textului */
+    color:gray;
+}
+
+.sterge{
+    margin: 0;
+    padding: 6px 12px;
+    background-color: crimson;
+}
+
+.sterge:disabled{
+    
+    opacity: 0.4;
+    cursor:not-allowed;
+}
